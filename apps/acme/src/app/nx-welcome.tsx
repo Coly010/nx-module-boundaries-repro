@@ -5,6 +5,9 @@
  Delete this file and get started with your project!
  * * * * * * * * * * * * * * * * * * * * * * * * * * * *
  */
+
+import {AcmeFeat} from "@acme/feat";
+
 export function NxWelcome({ title }: { title: string }) {
   return (
     <>
@@ -849,6 +852,7 @@ export function NxWelcome({ title }: { title: string }) {
           </p>
         </div>
       </div>
+      <AcmeFeat />
     </>
   );
 }
